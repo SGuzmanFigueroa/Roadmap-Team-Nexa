@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexa Frontend Roadmap</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating particles background -->
+    <div class="particles" id="particles"></div>
+
+    <header>
+
+        <div class="header-badge">Interactive Learning</div>
+
+        <h1>Nexa Frontend Roadmap</h1>
+
+        <p class="subtitle">
+            Master <span class="highlight">HTML</span> &bull; <span class="highlight">CSS</span> &bull; <span class="highlight">JavaScript</span>
+        </p>
+
+        <div class="controls">
+
+            <button class="btn btn-theme" id="themeToggle" onclick="toggleTheme()" title="Toggle between dark and light mode">
+                <span class="btn-label">Dark Mode</span>
+            </button>
+
+            <button class="btn btn-reset" onclick="resetProgress()" title="Reset all progress and start over">
+                <span class="btn-label">Reset</span>
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- Progress Section -->
+    <div class="progress-container">
+
+        <div class="progress-header">
+            <span class="progress-label">Total Progress</span>
+            <span class="progress-percent" id="progressPercent">0%</span>
+        </div>
+
+        <div class="progress-bar" title="Shows your overall completion percentage across all topics">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <div class="progress-stats">
+            <span id="progressText">0 of 12 completed</span>
+        </div>
+
+    </div>
+
+    <!-- Roadmap Sections -->
+    <main class="roadmap">
+
+        <section class="section fade-in">
+
+            <div class="section-title">
+                HTML Fundamentals
+                <span class="section-count" id="count-html">0/4</span>
+            </div>
+
+            <div class="nodes">
+
+                <div class="node" data-section="html" title="Learn the basic structure of an HTML5 document">
+                    <label>
+                        <input type="checkbox" class="task">
+                        <span class="checkmark"></span>
+                        <span class="node-text">HTML5 Structure</span>
+                    </label>
+                </div>
+
+                <div class="node" data-section="html" title="Understand semantic elements like header, nav, article, section">
+                    <label>
+                        <input type="checkbox" class="task">
+                        <span class="checkmark"></span>
+                        <span class="node-text">Semantic Tags</span>
+                    </label>
+                </div>
+
+                <div class="node" data-section="html" title="Create forms with inputs, validation, and submit handlers">
+                    <label>
+                        <input type="checkbox" class="task">
+                        <span class="checkmark"></span>
+                        <span class="node-text">Forms</span>
+                    </label>
+                </div>
+
+                <div class="node" data-section="html" title="Build and style data tables with rows and columns">
+                    <label>
+                        <input type="checkbox" class="task">
+                        <span class="checkmark"></span>
+                        <span class="node-text">Tables</span>
+                    </label>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section fade-in">
+
+            <div class="section-title">
+                CSS Fundamentals
+                <span class="section-count" id="count-css">0/4</span>
+            </div>
+
+            <div class="nodes">
+
+                <div class="node" data-section="css" title="Target elements with class, ID, attribute, and pseudo-selectors">
+                    <label>
+                        <input type="checkbox" class="task">
+                        <span class="checkmark"></span>
+                        <span class="node-text">Selectors</span>
+                    </label>
+                </div>
+
+                <div class="node" data-section="css" title="Create flexible layouts with the Flexbox model">
+                    <label>
+                        <input type="checkbox" class="task">
+                        <span class="checkmark"></span>
+                        <span class="node-text">Flexbox</span>
+                    </label>
+                </div>
+
+                <div class="node" data-section="css" title="Build two-dimensional layouts with CSS Grid">
+                    <label>
+                        <input type="checkbox" class="task">
+                        <span class="checkmark"></span>
+                        <span class="node-text">Grid</span>
+                    </label>
+                </div>
+
+                <div class="node" data-section="css" title="Make your sites look great on any device or screen size">
+                    <label>
+                        <input type="checkbox" class="task">
+                        <span class="checkmark"></span>
+                        <span class="node-text">Responsive Design</span>
+                    </label>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section fade-in">
+
+            <div class="section-title">
+                JavaScript Fundamentals
+                <span class="section-count" id="count-js">0/4</span>
+            </div>
+
+            <div class="nodes">
+
+                <div class="node" data-section="js" title="Store data using let, const, and var declarations">
+                    <label>
+                        <input type="checkbox" class="task">
+                        <span class="checkmark"></span>
+                        <span class="node-text">Variables</span>
+                    </label>
+                </div>
+
+                <div class="node" data-section="js" title="Write reusable blocks of code with function declarations and expressions">
+                    <label>
+                        <input type="checkbox" class="task">
+                        <span class="checkmark"></span>
+                        <span class="node-text">Functions</span>
+                    </label>
+                </div>
+
+                <div class="node" data-section="js" title="Manipulate HTML elements and handle events with the Document Object Model">
+                    <label>
+                        <input type="checkbox" class="task">
+                        <span class="checkmark"></span>
+                        <span class="node-text">DOM</span>
+                    </label>
+                </div>
+
+                <div class="node" data-section="js" title="Persist data in the browser using the LocalStorage API">
+                    <label>
+                        <input type="checkbox" class="task">
+                        <span class="checkmark"></span>
+                        <span class="node-text">LocalStorage</span>
+                    </label>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Confetti container -->
+    <div class="confetti-container" id="confettiContainer"></div>
+
+    <!-- Celebration Modal -->
+    <div class="modal-overlay" id="celebrationModal">
+        <div class="modal">
+            <h2 class="modal-title">Congratulations!</h2>
+            <p class="modal-text">You have completed all modules in the roadmap.</p>
+            <p class="modal-subtext">Keep learning and improving your skills.</p>
+            <button class="btn btn-primary" onclick="closeCelebration()">
+                <span class="btn-label">Continue</span>
+            </button>
+        </div>
+    </div>
+
+    <footer>
+
+        <div class="footer-content">
+            <p>&copy; 2026 Nexa Consulting</p>
+            <div class="footer-dots">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+            <p>Built with HTML &bull; CSS &bull; JavaScript</p>
+        </div>
+
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
